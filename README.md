@@ -1,10 +1,12 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:E11D48&height=200&section=header&text=Pabitra&fontSize=64&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn" width="100%" alt="Pabitra" />
+
 <img src="https://avatars.githubusercontent.com/u/181765423?v=4&s=240" width="108" alt="Pabitra" />
 
-<h1>Pabitra</h1>
+<a href="https://github.com/pabitra-senpai"><img alt="Independent Developer · Android & Browser Extension Developer · Python Backend Developer · Anime Enthusiast" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1400&color=E11D48&center=true&vCenter=true&repeat=true&width=520&height=40&lines=Independent+Developer;Android+%26+Browser+Extension+Developer;Python+Backend+Developer;Anime+Enthusiast" /></a>
 
-<p><b>Independent Developer</b> &nbsp;·&nbsp; West Bengal, India</p>
+<p><sub>West Bengal, India</sub></p>
 
 <p><img alt="Focus" src="https://img.shields.io/badge/Focus-Android%20%7C%20Browser%20%7C%20Python-E11D48?style=flat-square&labelColor=161B22" /></p>
 
@@ -19,6 +21,13 @@
 ## About
 
 I'm an independent developer building Android apps, browser extensions, and Python services — from native Kotlin and Flutter to Manifest V3 extensions and async Python backends with Pyrogram, aiohttp and MongoDB. I also build Python tooling for speech models and notebooks.
+
+---
+
+## Currently
+
+- **Building** — Android apps, browser extensions and Python services
+- **Watching** — Anime
 
 ---
 
@@ -80,6 +89,10 @@ I'm an independent developer building Android apps, browser extensions, and Pyth
 <img height="165" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pabitra-senpai&layout=compact&hide_border=true&bg_color=0D1117&title_color=E11D48&text_color=C9D1D9&langs_count=6" />
 </p>
 
+<p align="center">
+<img height="165" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=pabitra-senpai&theme=dark&hide_border=true&background=0D1117&ring=E11D48&fire=E11D48&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=E11D48&sideLabels=C9D1D9&dates=8B949E" />
+</p>
+
 ---
 
 ## Connect
@@ -87,10 +100,13 @@ I'm an independent developer building Android apps, browser extensions, and Pyth
 <p align="center">
 <a href="https://github.com/pabitra-senpai"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-%40pabitra--senpai-E11D48?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22" /></a>
 <a href="https://t.me/pabitra_senpai"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-%40pabitra__senpai-E11D48?style=for-the-badge&logo=telegram&logoColor=white&labelColor=161B22" /></a>
+<a href="https://youtube.com/@zorodubnetwork"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-%40zorodubnetwork-E11D48?style=for-the-badge&logo=youtube&logoColor=white&labelColor=161B22" /></a>
 </p>
 
 <div align="center">
 
-<sub>"Never give up — that's my ninja way."</sub>
+<sub>"Never give up — that's my ninja way." 🍥</sub>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E11D48,100:0D1117&height=90&section=footer&reversal=true" width="100%" alt="" />
