@@ -10,23 +10,21 @@
 
 </div>
 
-<p align="center">Building private, offline-first software with clean, deliberate interfaces.</p>
+<p align="center">Building local-first tools for Android and the browser.</p>
 
 ---
 
 ## About
 
-I'm an independent developer building practical tools for Android and the browser — software that runs locally, respects privacy, and feels considered down to the last detail. My work spans native Android with Kotlin, cross-platform apps with Flutter and Dart, Manifest V3 extensions in TypeScript and JavaScript, and Python tooling around speech models and notebooks.
-
-I care about clear architecture, honest limitations, and interfaces that stay fast and readable. Always learning, always building.
+I'm an independent developer building tools for Android and the browser. My work covers native Android with Kotlin, Flutter and Dart apps, Manifest V3 extensions in TypeScript and JavaScript, and Python tooling for speech models and notebooks.
 
 ---
 
 ## Approach
 
-- **Privacy by default** — local-first data, no accounts, no tracking.
-- **Offline when it counts** — tools that keep working without a network.
-- **Craft in the details** — dark themes, clear typography, restrained motion.
+- **Local by default** — app data stays on the device; no accounts, no tracking.
+- **Offline-first** — core features keep working without a network.
+- **Restrained UI** — dark and AMOLED themes, clear typography, minimal motion.
 
 ---
 
@@ -73,12 +71,8 @@ I care about clear architecture, honest limitations, and interfaces that stay fa
 ## GitHub
 
 <p align="center">
-<img height="190" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=pabitra-senpai&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E11D48&icon_color=E11D48&text_color=C9D1D9&rank_icon=github" />
-<img height="190" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pabitra-senpai&layout=compact&hide_border=true&bg_color=0D1117&title_color=E11D48&text_color=C9D1D9&langs_count=8" />
-</p>
-
-<p align="center">
-<img alt="Contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=pabitra-senpai&bg_color=0D1117&color=E11D48&line=E11D48&point=E11D48&area_color=161B22&hide_border=true" />
+<img height="165" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=pabitra-senpai&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E11D48&icon_color=E11D48&text_color=C9D1D9&rank_icon=github" />
+<img height="165" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pabitra-senpai&layout=compact&hide_border=true&bg_color=0D1117&title_color=E11D48&text_color=C9D1D9&langs_count=6" />
 </p>
 
 ---
@@ -90,12 +84,8 @@ I care about clear architecture, honest limitations, and interfaces that stay fa
 <a href="https://github.com/pabitra-senpai?tab=followers"><img alt="Follow on GitHub" src="https://img.shields.io/github/followers/pabitra-senpai?style=for-the-badge&label=Follow&color=E11D48&labelColor=161B22&logo=github&logoColor=white" /></a>
 </p>
 
-<p align="center">Ideas, feedback and collaboration are always welcome.</p>
-
----
-
 <div align="center">
 
-<sub>Thanks for stopping by &nbsp;·&nbsp; Keep learning, keep building</sub>
+<sub>Never give up.</sub>
 
 </div>
