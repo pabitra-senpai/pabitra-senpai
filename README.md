@@ -8,7 +8,7 @@
 
 <p><img alt="Focus" src="https://img.shields.io/badge/Focus-Android%20%7C%20Browser%20%7C%20Python-E11D48?style=flat-square&labelColor=161B22" /></p>
 
-<p><sub>忍道 &nbsp;·&nbsp; the ninja way</sub></p>
+<p><sub>the ninja way</sub></p>
 
 </div>
 
@@ -16,13 +16,13 @@
 
 ---
 
-## About <sub>· 自己紹介</sub>
+## About
 
 I'm an independent developer building Android apps, browser extensions, and Python services — from native Kotlin and Flutter to Manifest V3 extensions and async Python backends with Pyrogram, aiohttp and MongoDB. I also build Python tooling for speech models and notebooks.
 
 ---
 
-## Approach <sub>· 哲学</sub>
+## Approach
 
 - **Local by default** — app data stays on the device; no accounts, no tracking.
 - **Offline-first** — core features keep working without a network.
@@ -31,7 +31,7 @@ I'm an independent developer building Android apps, browser extensions, and Pyth
 
 ---
 
-## Technology Stack <sub>· 技術</sub>
+## Technology Stack
 
 **Mobile**
 
@@ -73,7 +73,7 @@ I'm an independent developer building Android apps, browser extensions, and Pyth
 
 ---
 
-## GitHub <sub>· 記録</sub>
+## GitHub
 
 <p align="center">
 <img height="165" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=pabitra-senpai&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E11D48&icon_color=E11D48&text_color=C9D1D9&rank_icon=github" />
@@ -82,7 +82,7 @@ I'm an independent developer building Android apps, browser extensions, and Pyth
 
 ---
 
-## Connect <sub>· 連絡</sub>
+## Connect
 
 <p align="center">
 <a href="https://github.com/pabitra-senpai"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-%40pabitra--senpai-E11D48?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22" /></a>
@@ -91,6 +91,6 @@ I'm an independent developer building Android apps, browser extensions, and Pyth
 
 <div align="center">
 
-<sub>「Never give up — that's my ninja way.」</sub>
+<sub>"Never give up — that's my ninja way."</sub>
 
 </div>
