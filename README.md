@@ -1,16 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:E11D48&height=200&section=header&text=Pabitra&fontSize=64&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn" width="100%" alt="Pabitra" />
-
 <img src="https://avatars.githubusercontent.com/u/181765423?v=4&s=240" width="108" alt="Pabitra" />
 
-<a href="https://github.com/pabitra-senpai"><img alt="Independent Developer · Android & Browser Extension Developer · Python Backend Developer · Anime Enthusiast" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1400&color=E11D48&center=true&vCenter=true&repeat=true&width=520&height=40&lines=Independent+Developer;Android+%26+Browser+Extension+Developer;Python+Backend+Developer;Anime+Enthusiast" /></a>
+<h1>Pabitra</h1>
 
-<p><sub>West Bengal, India</sub></p>
+<a href="https://github.com/pabitra-senpai"><img alt="Independent Developer · Android & Browser Extension Developer · Python Backend Developer · Anime Enthusiast" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&duration=3200&pause=1600&color=E11D48&center=true&vCenter=true&repeat=true&width=460&height=32&lines=Independent+Developer;Android+%26+Browser+Extension+Developer;Python+Backend+Developer;Anime+Enthusiast" /></a>
+
+<p><sub>West Bengal, India &nbsp;·&nbsp; the ninja way</sub></p>
 
 <p><img alt="Focus" src="https://img.shields.io/badge/Focus-Android%20%7C%20Browser%20%7C%20Python-E11D48?style=flat-square&labelColor=161B22" /></p>
-
-<p><sub>the ninja way</sub></p>
 
 </div>
 
@@ -108,5 +106,3 @@ I'm an independent developer building Android apps, browser extensions, and Pyth
 <sub>"Never give up — that's my ninja way." 🍥</sub>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E11D48,100:0D1117&height=90&section=footer&reversal=true" width="100%" alt="" />
