@@ -22,6 +22,8 @@ The ninja way, in my own words: build quietly, ship often, and never turn back.
 
 ## Work
 
+> **[Enginex](https://github.com/pabitra-senpai/Enginex)** `Python` — Universal software engineering skill system for AI coding agents. 18 skills across the full lifecycle, with a validator, packager, and installer. ![stars](https://img.shields.io/github/stars/pabitra-senpai/Enginex?style=flat-square&color=4F8EF7)
+
 > **[NexDL](https://github.com/pabitra-senpai/NexDL)** `Python` — Fast, ad-free video and audio downloader built on yt-dlp. ![stars](https://img.shields.io/github/stars/pabitra-senpai/NexDL?style=flat-square&color=4F8EF7)
 
 > **[Nexbyte](https://github.com/pabitra-senpai/Nexbyte)** `Dart` — On-device media downloader for share links. No account, no ads, no tracking. ![stars](https://img.shields.io/github/stars/pabitra-senpai/Nexbyte?style=flat-square&color=4F8EF7)
