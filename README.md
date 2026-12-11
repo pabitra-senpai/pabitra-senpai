@@ -6,7 +6,7 @@
 
 <h1>Pabitra</h1>
 
-<img alt="Developer intro" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1300&color=4F8EF7&center=true&vCenter=true&repeat=true&width=560&height=36&lines=Android%20%26%20Flutter%20developer;Python%20backend%20builder;Local-first%20by%20default;My%20ninja%20way%3A%20build%2C%20ship%2C%20repeat" />
+<img alt="Developer intro" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1300&color=4F8EF7&center=true&vCenter=true&repeat=true&width=420&height=36&lines=Android%20%26%20Flutter%20developer;Python%20backend%20builder;Local-first%20by%20default;My%20ninja%20way%3A%20build%2C%20ship%2C%20repeat" />
 
 <p><sub>West Bengal, India &nbsp;·&nbsp; Independent developer &nbsp;·&nbsp; Building local-first software</sub></p>
 
@@ -22,13 +22,13 @@ The ninja way, in my own words: build quietly, ship often, and never turn back.
 
 ## Work
 
-> **[NexDL](https://github.com/pabitra-senpai/NexDL)** `Python` — Fast, ad-free video and audio downloader built on yt-dlp. [![stars](https://img.shields.io/github/stars/pabitra-senpai/NexDL?style=flat-square&color=4F8EF7)](https://github.com/pabitra-senpai/NexDL/stargazers)
+> **[NexDL](https://github.com/pabitra-senpai/NexDL)** `Python` — Fast, ad-free video and audio downloader built on yt-dlp. ![stars](https://img.shields.io/github/stars/pabitra-senpai/NexDL?style=flat-square&color=4F8EF7)
 
-> **[Nexbyte](https://github.com/pabitra-senpai/Nexbyte)** `Dart` — On-device media downloader for share links. No account, no ads, no tracking. [![stars](https://img.shields.io/github/stars/pabitra-senpai/Nexbyte?style=flat-square&color=4F8EF7)](https://github.com/pabitra-senpai/Nexbyte/stargazers)
+> **[Nexbyte](https://github.com/pabitra-senpai/Nexbyte)** `Dart` — On-device media downloader for share links. No account, no ads, no tracking. ![stars](https://img.shields.io/github/stars/pabitra-senpai/Nexbyte?style=flat-square&color=4F8EF7)
 
-> **[NexShare](https://github.com/pabitra-senpai/NexShare)** `Python` — Self-hosted Telegram file sharing with revocable links and auto-delete delivery. [![stars](https://img.shields.io/github/stars/pabitra-senpai/NexShare?style=flat-square&color=4F8EF7)](https://github.com/pabitra-senpai/NexShare/stargazers)
+> **[NexShare](https://github.com/pabitra-senpai/NexShare)** `Python` — Self-hosted Telegram file sharing with revocable links and auto-delete delivery. ![stars](https://img.shields.io/github/stars/pabitra-senpai/NexShare?style=flat-square&color=4F8EF7)
 
-> **[OmniVoice-Collab](https://github.com/pabitra-senpai/OmniVoice-Collab)** `Jupyter` — Colab notebook for voice cloning and design across 600+ languages. [![stars](https://img.shields.io/github/stars/pabitra-senpai/OmniVoice-Collab?style=flat-square&color=4F8EF7)](https://github.com/pabitra-senpai/OmniVoice-Collab/stargazers)
+> **[OmniVoice-Collab](https://github.com/pabitra-senpai/OmniVoice-Collab)** `Jupyter` — Colab notebook for voice cloning and design across 600+ languages. ![stars](https://img.shields.io/github/stars/pabitra-senpai/OmniVoice-Collab?style=flat-square&color=4F8EF7)
 
 ## Stack
 
@@ -46,6 +46,10 @@ The ninja way, in my own words: build quietly, ship often, and never turn back.
 <p align="center">
   <img alt="Contribution activity" src="https://ghchart.rshah.org/4F8EF7/pabitra-senpai" />
 </p>
+
+## Connect
+
+[GitHub](https://github.com/pabitra-senpai) · [Telegram](https://t.me/pabitra_senpai) · [YouTube](https://youtube.com/@zorodubnetwork)
 
 ---
 
