@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0A1128,0B1E3A&height=150&section=header&text=PABITRA&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=30&desc=THE%20NINJA%20WAY&descAlignY=58&descSize=13" alt="Pabitra" width="100%" />
-
 <a href="https://github.com/pabitra-senpai">
   <img src="https://avatars.githubusercontent.com/u/181765423?v=4&s=200" width="92" alt="Pabitra" />
 </a>
